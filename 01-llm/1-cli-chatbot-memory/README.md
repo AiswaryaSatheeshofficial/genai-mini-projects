@@ -1,102 +1,102 @@
-# \# CLI Chatbot with Memory
+##### \# CLI Chatbot with Memory
 
-# 
+##### 
 
-# A terminal chatbot that streams replies from an LLM and remembers the conversation.
+##### A terminal chatbot that streams replies from an LLM and remembers the conversation.
 
-# 
+##### 
 
-# \*\*Level:\*\* Basic · \*\*Topic:\*\* LLM Fundamentals
+##### \*\*Level:\*\* Basic · \*\*Topic:\*\* LLM Fundamentals
 
-# 
+##### 
 
-# \## What it does
+##### \## What it does
 
-# \- Chats in the terminal with streaming (token by token) responses
+##### \- Chats in the terminal with streaming (token by token) responses
 
-# \- Remembers earlier messages in the same session
+##### \- Remembers earlier messages in the same session
 
-# \- Reads the API key from a `.env` file, so no secrets are in the code
+##### \- Reads the API key from a `.env` file, so no secrets are in the code
 
-# 
+##### 
 
-# \## What I learned
+##### \## What I learned
 
-# \- How a chat API call works (system, user, and assistant roles)
+##### \- How a chat API call works (system, user, and assistant roles)
 
-# \- Memory is just the message list: the full history is sent to the model on every turn
+##### \- Memory is just the message list: the full history is sent to the model on every turn
 
-# \- How streaming works, and how to keep API keys out of Git
+##### \- How streaming works, and how to keep API keys out of Git
 
-# 
+##### 
 
-# \## Example
+##### \## Example
 
-# 
+##### 
 
-# ```
+##### ```
 
-# You: My name is Aiswarya and I am learning GenAI.
+##### You: My name is Aiswarya and I am learning GenAI.
 
-# Bot: Nice to meet you, Aiswarya! How can I help you with your GenAI journey today?
+##### Bot: Nice to meet you, Aiswarya! How can I help you with your GenAI journey today?
 
-# 
+##### 
 
-# You: What is my name and what am I learning?
+##### You: What is my name and what am I learning?
 
-# Bot: You're Aiswarya, and you're learning Generative AI (GenAI).
+##### Bot: You're Aiswarya, and you're learning Generative AI (GenAI).
 
-# ```
+##### ```
 
-# 
+##### 
 
-# \## Setup
+##### \## Setup
 
-# 
+##### 
 
-# ```bash
+##### ```bash
 
-# python -m venv .venv
+##### python -m venv .venv
 
-# .venv\\Scripts\\activate
+##### .venv\\Scripts\\activate
 
-# python -m pip install -r requirements.txt
+##### python -m pip install -r requirements.txt
 
-# ```
+##### ```
 
-# 
+##### 
 
-# 1\. Get a free API key from \[console.groq.com](https://console.groq.com)
+##### 1\. Get a free API key from \[console.groq.com](https://console.groq.com)
 
-# 2\. Copy `.env.example` to `.env` and put your key in it
+##### 2\. Copy `.env.example` to `.env` and put your key in it
 
-# 3\. Run:
+##### 3\. Run:
 
-# 
+##### 
 
-# ```bash
+##### ```bash
 
-# python chatbot.py
+##### python chatbot.py
 
-# ```
+##### ```
 
-# 
+##### 
 
-# `list\_models.py` prints the models available to your account. Model names change over time, so edit the `MODEL` line in `chatbot.py` if needed.
+##### `list\_models.py` prints the models available to your account. Model names change over time, so edit the `MODEL` line in `chatbot.py` if needed.
 
-# 
+##### 
 
-# \## Limitations (and what's next)
+##### \## Limitations (and what's next)
 
-# \- Memory is lost when the program exits
+##### \- Memory is lost when the program exits
 
-# \- The history grows every turn, so long chats will eventually hit the context window limit
+##### \- The history grows every turn, so long chats will eventually hit the context window limit
 
-# \- Next step: add a sliding window and summary memory (planned in the memory strategies project)
+##### \- Next step: add a sliding window and summary memory (planned in the memory strategies project)
 
-# 
+##### 
 
-# \## Tech
+##### \## Tech
 
-# Python, Groq API, python-dotenv
+##### Python, Groq API, python-dotenv
 
