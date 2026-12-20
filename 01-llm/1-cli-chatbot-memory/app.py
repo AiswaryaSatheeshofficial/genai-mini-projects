@@ -56,7 +56,7 @@ if "summarized_upto" not in st.session_state:
 
 # ---------- Sidebar controls ----------
 with st.sidebar:
-    st.title("🔍 Zeyra")
+    st.title("🔍 X-Ray Chatbot")
     st.caption("See what happens inside an LLM chat.")
     persona = st.selectbox("Persona (system prompt)", list(PERSONAS))
     strategy = st.radio(
