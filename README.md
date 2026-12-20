@@ -76,5 +76,5 @@ Python, Groq / Gemini APIs, Streamlit, FastAPI
 
 
 
-Aiswarya Satheesh: \[LinkedIn](https://www.linkedin.com/) 
+Aiswarya Satheesh: \[LinkedIn](www.linkedin.com/in/aiswaryasatheesh0)
 
